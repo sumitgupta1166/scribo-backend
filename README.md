@@ -1,4 +1,4 @@
-PDF Annotator - Backend
+Scribe (PDF Annotator) - Backend
 
 Features:
 - User signup/login (JWT)
